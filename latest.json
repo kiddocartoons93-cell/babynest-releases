@@ -1,6 +1,6 @@
 {
-  "versionCode": 57,
-  "versionName": "1.3.25",
-  "apkUrl": "https://github.com/kiddocartoons93-cell/babynest-releases/releases/download/Baby_Nest_v1.3.25/Baby_Nest_v1.3.25.apk",
-  "releaseNotes": "Baby Nest v1.3.25. Includes the in-app update checker, APK download, and Android installation handoff."
+  "versionCode": 58,
+  "versionName": "1.3.26",
+  "apkUrl": "https://github.com/kiddocartoons93-cell/babynest-releases/releases/download/v1.3.26/BabyNest.apk",
+  "releaseNotes": "Baby Nest v1.3.26. Includes the compact Premium Plum settings update and release signing configuration."
 }
